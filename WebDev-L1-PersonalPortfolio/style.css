@@ -1,0 +1,271 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7fc;
+    color: #25233a;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #6258e5;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #25233a;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6258e5;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+#home {
+    background-color: #eeecff;
+    padding: 120px 8%;
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #6258e5;
+    margin-bottom: 10px;
+}
+
+#home h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #6258e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #6258e5;
+}
+
+
+.project-card {
+    background-color: white;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    border-left: 5px solid #6258e5;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card h3 {
+    color: #6258e5;
+    margin-bottom: 10px;
+}
+
+
+footer {
+    background-color: #25233a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        padding: 80px 5%;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+}
+
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(98, 88, 229, 0.18);
+}
+
+#home a {
+    transition: background-color 0.3s ease;
+}
+
+#home a:hover {
+    background-color: #4940bd;
+}
+
+
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    background-color: #6258e5;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: #4940bd;
+}
+
+#home a {
+    margin-right: 10px;
+}
+
+#home a:nth-of-type(2) {
+    background-color: transparent;
+    color: #6258e5;
+    border: 2px solid #6258e5;
+}
+
+#home a:nth-of-type(2):hover {
+    background-color: #6258e5;
+    color: white;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #6258e5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #6258e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.project-card a:hover {
+    background-color: #4940bd;
+}
+
+.back-to-top {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+    background-color: #6258e5;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#home h1,
+#home h2,
+#home p,
+#home a {
+    animation: fadeIn 1s ease-in-out;
+}
