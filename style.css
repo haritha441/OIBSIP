@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+    color: #25234a;
+    text-align: center;
+}
+
+h1 {
+    color: #6258e5;
+    font-size: 40px;
+    margin-top: 100px;
+}
+
+p {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #555;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background-color: white;
+}
+
+nav h2 {
+    color: #6258e5;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+nav ul li {
+    font-size: 16px;
+    cursor: pointer;
+    color: #25234a;
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #6258e5;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    background-color: #6258e5;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.features {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    color: #25234a;
+    margin-bottom: 40px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 35px 25px;
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card h3 {
+    color: #6258e5;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+
+.about {
+    background-color: white;
+    padding: 70px 40px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #6258e5;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+}
+.contact {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #f4f3ff;
+}
+
+.contact h2 {
+    color: #25234a;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #6258e5;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+footer {
+    background-color: #25234a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
